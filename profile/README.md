@@ -1,4 +1,5 @@
-> [!WARNING] This project is deprecated and no longer maintained.
+> [!WARNING]
+> This project is deprecated and no longer maintained.
 
 # DevLights
 
